@@ -89,16 +89,16 @@ Desenvolvedor **Java** focado em back-end, com experiência em **Spring Boot**, 
 
 <p align="center">
   <a href="https://github.com/JareddGabriell/Estoque-Pantanal">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JareddGabriell&repo=Estoque-Pantanal&theme=tokyonight&hide_border=true" alt="Estoque-Pantanal" />
+    <img src="https://github-readme-stats-rosy-three-11.vercel.app/api/pin/?username=JareddGabriell&repo=Estoque-Pantanal&theme=tokyonight&hide_border=true" alt="Estoque-Pantanal" />
   </a>
   <a href="https://github.com/JareddGabriell/VehicleCatalog">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JareddGabriell&repo=VehicleCatalog&theme=tokyonight&hide_border=true" alt="VehicleCatalog" />
+    <img src="https://github-readme-stats-rosy-three-11.vercel.app/api/pin/?username=JareddGabriell&repo=VehicleCatalog&theme=tokyonight&hide_border=true" alt="VehicleCatalog" />
   </a>
   <a href="https://github.com/JareddGabriell/NTP---client-and-server">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JareddGabriell&repo=NTP---client-and-server&theme=tokyonight&hide_border=true" alt="NTP client and server" />
+    <img src="https://github-readme-stats-rosy-three-11.vercel.app/api/pin/?username=JareddGabriell&repo=NTP---client-and-server&theme=tokyonight&hide_border=true" alt="NTP client and server" />
   </a>
   <a href="https://github.com/JareddGabriell/twenty-tcc">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JareddGabriell&repo=twenty-tcc&theme=tokyonight&hide_border=true" alt="twenty-tcc" />
+    <img src="https://github-readme-stats-rosy-three-11.vercel.app/api/pin/?username=JareddGabriell&repo=twenty-tcc&theme=tokyonight&hide_border=true" alt="twenty-tcc" />
   </a>
 </p>
 
@@ -118,8 +118,8 @@ Desenvolvedor **Java** focado em back-end, com experiência em **Spring Boot**, 
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JareddGabriell&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JareddGabriell&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="170" src="https://github-readme-stats-rosy-three-11.vercel.app/api?username=JareddGabriell&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats-rosy-three-11.vercel.app/api/top-langs/?username=JareddGabriell&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=pt-br" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
